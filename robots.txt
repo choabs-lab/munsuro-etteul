@@ -1,0 +1,29 @@
+# robots.txt — 문수로에뜰공인중개사사무소
+# 참고: 이 파일은 GitHub Pages 프로젝트 경로(/munsuro-etteul/)에 놓입니다.
+# 검색엔진은 도메인 루트의 robots.txt만 읽으므로, 색인 요청은 Google Search Console의
+# sitemap 제출(https://choabs-lab.github.io/munsuro-etteul/sitemap.xml)과 URL 검사 도구로 진행하세요.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Yeti
+Allow: /
+User-agent: Daum
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://choabs-lab.github.io/munsuro-etteul/sitemap.xml
