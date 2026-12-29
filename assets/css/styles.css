@@ -129,6 +129,17 @@ strong, b { color: var(--ink); }
 }
 .page-hero h1 { color: #fff; margin-bottom: 8px; }
 .page-hero .lead { color: #D3DEEA; margin: 0; max-width: 760px; }
+/* 아이파크 매수 가이드 히어로 — 브랜드 큰글씨 + 위치 작은글씨 위계 (2026-12-29 사용자 요청) */
+.hero-brand-lockup { margin: 0 0 16px; padding: 2px 0 2px 14px; border-left: 5px solid var(--gold); }
+.hero-brand-name {
+  margin: 0; font-size: clamp(2rem, 5vw, 2.85rem); font-weight: 900;
+  line-height: 1.14; letter-spacing: -0.035em; color: var(--gold-l);
+  text-shadow: 0 2px 14px rgba(7, 26, 46, 0.55);
+}
+.hero-brand-sub {
+  margin: 6px 0 0; font-size: clamp(0.95rem, 1.5vw, 1.05rem); font-weight: 700;
+  line-height: 1.45; color: #DCE7F2; letter-spacing: 0.005em;
+}
 .crumbs { background: var(--navy-deep); color: #A9BDD3; font-size: 13px; padding: 8px 0; }
 .crumbs a { color: var(--gold-l); text-decoration: none; }
 .crumbs span[aria-hidden] { margin: 0 7px; color: #6E8399; }
