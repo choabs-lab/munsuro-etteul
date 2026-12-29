@@ -132,10 +132,12 @@ strong, b { color: var(--ink); }
 /* 아이파크 매수 가이드 히어로 — 브랜드 큰글씨 + 위치 작은글씨 위계 (2026-12-29 사용자 요청) */
 .hero-brand-lockup { margin: 0 0 16px; padding: 2px 0 2px 14px; border-left: 5px solid var(--gold); }
 .hero-brand-name {
-  margin: 0; font-size: clamp(2rem, 5vw, 2.85rem); font-weight: 900;
-  line-height: 1.14; letter-spacing: -0.035em; color: var(--gold-l);
+  margin: 0; font-size: clamp(1.45rem, 6.6vw, 2.85rem); font-weight: 900;
+  line-height: 1.14; letter-spacing: -0.05em; color: var(--gold-l);
   text-shadow: 0 2px 14px rgba(7, 26, 46, 0.55);
+  white-space: nowrap;
 }
+@media (max-width: 350px) { .hero-brand-name { font-size: 1.28rem; } }
 .hero-brand-sub {
   margin: 6px 0 0; font-size: clamp(0.95rem, 1.5vw, 1.05rem); font-weight: 700;
   line-height: 1.45; color: #DCE7F2; letter-spacing: 0.005em;
