@@ -229,6 +229,41 @@ th { background: var(--navy); color: #fff; font-weight: 700; }
 tbody tr:nth-child(even) { background: #FBF8F1; }
 td b { color: var(--navy); }
 
+/* ---------- 취급 단지 19곳 (3개 그룹 표) ---------- */
+.cgroup { margin: 6px 0 26px; }
+.cgroup-head { border-left: 5px solid var(--gold); padding: 2px 0 2px 14px; margin: 0 0 10px; }
+.cgroup-head h3 { margin: 0 0 4px; font-size: clamp(1.12rem, 2.2vw, 1.34rem); }
+.cgroup-head .cgroup-count {
+  display: inline-block; margin-left: 6px; background: var(--warm); color: var(--brown);
+  border: 1.5px solid var(--gold); border-radius: 999px; padding: 1px 10px;
+  font-size: 12.5px; font-weight: 800; vertical-align: middle; white-space: nowrap;
+}
+.cgroup-head p { margin: 0; font-size: 14.5px; color: var(--slate); }
+.c-table { min-width: 760px; }
+.c-table caption { caption-side: top; text-align: left; font-size: 12.5px; color: var(--slate); padding: 0 0 6px; }
+.c-table th { white-space: nowrap; }
+.c-table td { font-size: 14px; line-height: 1.55; }
+.c-table td.c-name { min-width: 176px; }
+.c-table td.c-name b { display: block; font-size: 15px; color: var(--navy); line-height: 1.4; }
+.c-table .c-badge {
+  display: inline-block; background: var(--navy); color: var(--gold-l); border-radius: 999px;
+  padding: 1px 8px; font-size: 11.5px; font-weight: 800; margin: 3px 4px 0 0;
+}
+.c-table .c-badge.gold { background: var(--gold); color: var(--navy); }
+.c-table .c-note { display: block; color: var(--slate); font-size: 12.5px; margin-top: 3px; line-height: 1.45; }
+.c-table tr.is-key td { background: #FFFDF7; }
+.c-legend {
+  display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--slate);
+  margin: 10px 0 0; padding: 0; list-style: none;
+}
+.c-legend li::before { content: "■ "; color: var(--gold); font-size: 10px; vertical-align: 1px; }
+@media (max-width: 760px) {
+  .c-table { min-width: 640px; }
+  .c-table td, .c-table th { padding: 8px 8px; }
+  .cgroup-head .cgroup-count { display: block; width: fit-content; margin: 4px 0 0; }
+}
+.c-table td:nth-child(2), .c-table td:nth-child(4) { white-space: nowrap; }
+
 /* ---------- FAQ ---------- */
 .faq details {
   background: #fff; border: 1.5px solid var(--line); border-radius: 14px;
