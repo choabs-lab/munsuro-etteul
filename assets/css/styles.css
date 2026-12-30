@@ -71,7 +71,7 @@ strong, b { color: var(--ink); }
 .skip:focus { left: 8px; top: 8px; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
 
-/* ---------- 오유입 방지 상단 배너 ---------- */
+/* ---------- 상단 안내 배너 (현재 미사용) ---------- */
 .warn {
   display: flex; align-items: center; justify-content: center; gap: 7px;
   background: linear-gradient(90deg, #FBF1DA 0%, var(--warm) 50%, #FBF1DA 100%);
